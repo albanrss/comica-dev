@@ -23,8 +23,8 @@ const experiences = (await getCollection("experiences")).sort((a, b) =>
 						const period = item.data.end
 							? item.data.end === item.data.start
 								? item.data.start
-								: `${item.data.start} — ${item.data.end}`
-							: `${item.data.start} — Présent`;
+								: `${item.data.start} · ${item.data.end}`
+							: `${item.data.start} · Présent`;
 
 						return (
 							<li class:list={["timeline__item", `accent-${item.data.accent}`]}>
