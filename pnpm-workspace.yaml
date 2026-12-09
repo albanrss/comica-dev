@@ -1,3 +1,8 @@
+# Required by pnpm 9 (used by Cloudflare's build image). Latest pnpm no longer
+# needs it, but without it older versions fail with "packages field missing".
+packages:
+  - "."
+
 allowBuilds:
   esbuild: true
   # Prebuilt binaries are installed via optional deps (@img/sharp-*).
