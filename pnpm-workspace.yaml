@@ -1,0 +1,7 @@
+allowBuilds:
+  esbuild: true
+  # Prebuilt binaries are installed via optional deps (@img/sharp-*).
+  # sharp's own install script only builds from source when it detects a
+  # global libvips (the case on this machine), which fails without dev headers.
+  sharp: false
+  workerd: true
