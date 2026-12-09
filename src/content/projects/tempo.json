@@ -1,0 +1,8 @@
+{
+	"title": "Tempo",
+	"description": "Application Android permettant de limiter le temps d'utilisation des applications par heure, plutôt que par jour.",
+	"year": 2026,
+	"stack": ["Flutter", "Dart", "Kotlin"],
+	"accent": "green",
+	"repo": "https://github.com/albanrss/Tempo"
+}
